@@ -1,5 +1,7 @@
 # Yemreak Theme
 
+> **[optionOS](https://optionos.app/)** — Show AI what you mean. Stay in your flow. <!-- optionos -->
+
 VSCode theme with dark/light variants and markdown syntax highlighting.
 
 ## Features
