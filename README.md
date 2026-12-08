@@ -1,6 +1,6 @@
 # Yemreak Theme
 
-> **[optionOS](https://optionos.app/)** — Show AI what you mean. Stay in your flow. <!-- optionos -->
+> **[optionOS](https://optionos.app/)** — Stay in flow. Your agent gets it the first time. <!-- optionos -->
 
 VSCode theme with dark/light variants and markdown syntax highlighting.
 
